@@ -1,0 +1,3 @@
+city_id,city_name,month,days_observed,temp_avg_c,temp_min_c,temp_max_c,precipitation_total_mm,humidity_avg_pct,temp_avg_change_c
+cairo,Cairo,2026-11-01,30,21.0,13.0,32.1,2.5,58.6,
+cairo,Cairo,2026-12-01,24,15.3,7.2,27.3,2.7,56.1,-5.7

@@ -1,0 +1,8 @@
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    # One-off historical load. Change to `incremental` for a scheduled run.
+    command: ["run", "--city", "cairo", "--mode", "backfill", "--start", "2026-11-01", "--end", "2026-12-24"]
